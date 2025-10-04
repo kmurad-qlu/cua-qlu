@@ -1,0 +1,132 @@
+================================================================================
+                 🚀 COMPUTER USE AGENT - GEMINI SETUP 🚀
+================================================================================
+
+Your automation is ready! Using Google Gemini (FREE tier available!)
+
+--------------------------------------------------------------------------------
+                              QUICK START
+--------------------------------------------------------------------------------
+
+Step 1: Get Your FREE Gemini API Key
+────────────────────────────────────
+→ Visit: https://aistudio.google.com/app/apikey
+→ Sign in with Google
+→ Click "Create API Key"
+→ Copy the key (starts with "AIzaSy...")
+
+
+Step 2: Create .env File
+────────────────────────────────────
+Run this command (replace with your actual key):
+
+    echo 'GEMINI_API_KEY=AIzaSy-your-actual-key-here' > .env
+
+
+Step 3: Start Computer Server (Terminal 1)
+────────────────────────────────────
+    python -m computer_server
+
+Keep this terminal running!
+
+
+Step 4: Run Automation (Terminal 2)
+────────────────────────────────────
+Make sure Edge browser is open at: https://people.qlu.ai/search/conversation/new
+
+Then run:
+    ./run_edge_automation.sh
+
+OR run directly:
+    python edge_browser_automation.py
+
+
+--------------------------------------------------------------------------------
+                         WHAT WILL HAPPEN
+--------------------------------------------------------------------------------
+
+The AI will:
+  1. 📸 Take a screenshot of your desktop
+  2. 🔍 Identify the Edge browser and text input field
+  3. 🖱️ Click on the input field
+  4. ⌨️ Type: "Find me CEOs for a Generative AI company in US"
+  5. ✅ Verify success
+
+Time: ~20-30 seconds
+Cost: FREE (with Gemini's free tier) or ~$0.001-0.01
+
+--------------------------------------------------------------------------------
+                            DOCUMENTATION
+--------------------------------------------------------------------------------
+
+📖 READ THESE FILES:
+
+  1. GEMINI_SETUP.md          ⭐ COMPLETE Gemini guide (START HERE!)
+  2. README_GEMINI.md          Quick reference for Gemini
+  3. QUICK_START.md            General quick start guide
+  4. EDGE_AUTOMATION_GUIDE.md  Detailed troubleshooting
+
+🛠️ SCRIPTS:
+
+  • edge_browser_automation.py  Main automation script
+  • run_edge_automation.sh       Automated setup & run
+  • test_connection.py           Test your setup
+
+--------------------------------------------------------------------------------
+                          TROUBLESHOOTING
+--------------------------------------------------------------------------------
+
+❌ "Connection refused"
+   → Start computer server: python -m computer_server
+
+❌ "API key not found"
+   → Check .env file: cat .env
+   → Should contain: GEMINI_API_KEY=AIzaSy-your-key
+
+❌ "Can't find input field"
+   → Make sure Edge browser is open and visible
+   → Don't minimize the browser window
+
+❌ "Rate limit exceeded"
+   → You hit the free tier limit (1,500/day)
+   → Wait until tomorrow or upgrade to paid tier
+
+📚 Full troubleshooting: Read GEMINI_SETUP.md
+
+--------------------------------------------------------------------------------
+                         CUSTOMIZATION
+--------------------------------------------------------------------------------
+
+Change what to type:
+  → Edit edge_browser_automation.py, line ~64
+
+Use different Gemini model:
+  → Edit edge_browser_automation.py, line 44
+  → Options: gemini-2.0-flash-exp (default)
+             gemini-1.5-pro (more accurate)
+             gemini-1.5-flash (faster)
+
+Switch to OpenAI/Anthropic:
+  → Add OPENAI_API_KEY or ANTHROPIC_API_KEY to .env
+  → Edit edge_browser_automation.py, line 44
+
+--------------------------------------------------------------------------------
+                              SUPPORT
+--------------------------------------------------------------------------------
+
+🔗 Gemini API Keys: https://aistudio.google.com/app/apikey
+📚 CUA Docs:        https://docs.trycua.com/
+💬 Discord:         https://discord.com/invite/mVnXXpdE85
+🐙 GitHub:          https://github.com/trycua/cua
+
+--------------------------------------------------------------------------------
+
+Ready? Run these 3 commands:
+
+  1. echo 'GEMINI_API_KEY=your-key' > .env
+  2. python -m computer_server              (Terminal 1, keep running)
+  3. ./run_edge_automation.sh               (Terminal 2)
+
+Good luck! 🚀
+
+================================================================================
