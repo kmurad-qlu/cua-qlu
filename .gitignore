@@ -1,259 +1,181 @@
+# ============================================================================
+# CRITICAL: NEVER COMMIT THESE FILES - CONTAINS SECRETS & API KEYS
+# ============================================================================
+
+# Environment files with API keys and credentials
+.env
+.env.*
+!.env.example
+*.env
+env.py
+
+# API Keys and Credentials
+*api_key*
+*apikey*
+*secret*
+*password*
+*credentials*
+*token*
+secrets.json
+config.json
+
+# Browser session data (may contain login cookies)
+/tmp/linkedin_*
+linkedin_cookies.json
+*_cookies.json
+browser_data/
+user_data/
+
+# Personal data
+hiring_data/*.json
+hiring_data/*.txt
+hiring_data/*.log
+!hiring_data/.gitkeep
+
+# ============================================================================
+# Python
+# ============================================================================
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
-
-node_modules/*
-*/node_modules
-**/node_modules
 
 # Distribution / packaging
 .Python
 build/
-!libs/lume/scripts/build/
 develop-eggs/
 dist/
 downloads/
 eggs/
 .eggs/
-lib/*
-!libs/lumier/src/lib/
+lib/
 lib64/
 parts/
 sdist/
 var/
 wheels/
-share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
 MANIFEST
 
 # PyInstaller
-#  Usually these files are written by a python script from a template
-#  before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
 *.spec
-
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
 
 # Unit test / coverage reports
 htmlcov/
 .tox/
-.nox/
 .coverage
 .coverage.*
 .cache
 nosetests.xml
 coverage.xml
 *.cover
-*.py,cover
 .hypothesis/
 .pytest_cache/
-cover/
 
-# Translations
-*.mo
-*.pot
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.pyenv/
 
-# Django stuff:
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-
-# Flask stuff:
-instance/
-.webassets-cache
-
-# Scrapy stuff:
-.scrapy
-
-# Sphinx documentation
-docs/_build/
-
-# PyBuilder
-.pybuilder/
-target/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# IPython
-profile_default/
-ipython_config.py
-
+# PDM
 .pdm.toml
-.pdm-python
 .pdm-build/
-
-# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
 __pypackages__/
 
-# Celery stuff
-celerybeat-schedule
-celerybeat.pid
+# ============================================================================
+# IDEs and Editors
+# ============================================================================
 
-# SageMath parsed files
-*.sage.py
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
 
-# Environments
-.env
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
+# PyCharm
+.idea/
+*.iml
 
-# Spyder project settings
-.spyderproject
-.spyproject
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
 
-# Rope project settings
-.ropeproject
+# Vim
+*.swp
+*.swo
+*~
 
-# mkdocs documentation
-/site
+# ============================================================================
+# Operating System
+# ============================================================================
 
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Scripts
-server/scripts/
-
-# Pyre type checker
-.pyre/
-
-# pytype static type analyzer
-.pytype/
-
-# Cython debug symbols
-cython_debug/
-
-# Ruff stuff:
-.ruff_cache/
-
-# PyPI configuration file
-.pypirc
-
-# Conda
-.conda/
-
-# Local environment
-.env.local
-
-# macOS DS_Store
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
 
-weights/
-weights/icon_detect/
-weights/icon_detect/model.pt
-weights/icon_detect/model.pt.zip
-weights/icon_detect/model.pt.zip.part*
+# Linux
+*~
+.directory
 
-libs/python/omniparser/weights/icon_detect/model.pt
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
 
-# Example test data and output
-examples/test_data/
-examples/output/
+# ============================================================================
+# Logs and Databases
+# ============================================================================
 
-/screenshots/
+*.log
+*.sql
+*.sqlite
+*.db
 
-/experiments/
+# Cron logs
+/tmp/cron_monitor.log
+cron_monitor.log
+monitor_log.txt
 
-/logs/
+# ============================================================================
+# Backup and Temporary Files
+# ============================================================================
 
-# Xcode
-#
-# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+*.bak
+*.backup
+*.tmp
+*.temp
+*~
 
-## User settings
-xcuserdata/
+# ============================================================================
+# Node.js (for docs/)
+# ============================================================================
 
-## Obj-C/Swift specific
-*.hmap
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-## App packaging
-*.ipa
-*.dSYM.zip
-*.dSYM
+# ============================================================================
+# Build artifacts
+# ============================================================================
 
-## Playgrounds
-timeline.xctimeline
-playground.xcworkspace
+*.pyc
+*.pyo
+*.whl
+.pdm-build/
 
-# Swift Package Manager
-#
-# Add this line if you want to avoid checking in source code from Swift Package Manager dependencies.
-# Packages/
-# Package.pins
-# Package.resolved
-# *.xcodeproj
-#
-# Xcode automatically generates this directory with a .xcworkspacedata file and xcuserdata
-# hence it is not needed unless you have added a package configuration file to your project
-.swiftpm/
-.build/
+# ============================================================================
+# Git
+# ============================================================================
 
-# CocoaPods
-#
-# We recommend against adding the Pods directory to your .gitignore. However
-# you should judge for yourself, the pros and cons are mentioned at:
-# https://guides.cocoapods.org/using/using-cocoapods.html#should-i-check-the-pods-directory-into-source-control
-#
-# Pods/
-#
-# Add this line if you want to avoid checking in source code from the Xcode workspace
-# *.xcworkspace
-
-# Carthage
-#
-# Add this line if you want to avoid checking in source code from Carthage dependencies.
-# Carthage/Checkouts
-Carthage/Build/
-
-# fastlane
-#
-# It is recommended to not store the screenshots in the git repo.
-# Instead, use fastlane to re-generate the screenshots whenever they are needed.
-# For more information about the recommended setup visit:
-# https://docs.fastlane.tools/best-practices/source-control/#source-control
-fastlane/report.xml
-fastlane/Preview.html
-fastlane/screenshots/**/*.png
-fastlane/test_output
-
-# Ignore folder
-ignore
-
-# .release
-.release/
-
-# Shared folder
-shared
-
-# Trajectories
-trajectories/
-
-# Installation ID Storage
-.storage/
-
-# Gradio settings
-.gradio_settings.json
-
-# Lumier Storage
-storage/
-
-# Trashes
-.Trashes
-.Trash-1000/
-
-post-provision
+.git/
+.gitattributes
